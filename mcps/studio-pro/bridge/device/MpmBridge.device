@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- music-production-mcp bridge: a portless control surface that answers
+     requests dropped in a local mailbox folder. The detector attributes let
+     Studio Pro find the device and set Receive From when the port appears. Derived from fender-studio-mcp
+     (MIT, Adam Morgan / Boris Miljkovic). -->
+<DeviceDefinition
+	vendor="music-production-mcp"
+	name="MPM Bridge"
+	classID="{8E1F5B6A-3C42-4D9E-A7B1-2F6C0D9E4A51}"
+	category="Surface"
+	detectorPortName="music-production-mcp"
+	detectorReceivePortName="music-production-mcp"
+	nativeCode="JSControlSurfaceDevice"
+	deviceScriptFile="MpmDevice.js"
+	deviceScriptFile.functionName="createMpmDevice"
+	surfaceFile="MpmSurface.xml"
+	componentScriptFile="MpmComponent.js"
+	componentScriptFile.functionName="createMpmComponent"
+/>

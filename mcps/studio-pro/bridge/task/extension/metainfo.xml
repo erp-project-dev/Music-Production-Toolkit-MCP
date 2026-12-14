@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaInformation>
+	<Attribute id="Package:ID" value="music-production-mcp.tasks"/>
+	<Attribute id="Package:Name" value="music-production-mcp Track Tasks"/>
+	<Attribute id="Package:Description" value="Lets music-production-mcp organise tracks into folders"/>
+	<Attribute id="Package:Version" value="0.1.0.0"/>
+	<Attribute id="Package:Vendor" value="music-production-mcp"/>
+</MetaInformation>

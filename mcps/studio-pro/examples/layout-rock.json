@@ -1,0 +1,35 @@
+{
+  "description": "Example of a basic layout (rock): a reference for designing one, not a template to apply.",
+  "tracks": [
+    {
+      "instrument": "drums",
+      "type": "instrument"
+    },
+    {
+      "instrument": "bass",
+      "type": "audio-mono"
+    },
+    {
+      "instrument": "guitar",
+      "role": "riff",
+      "side": "left",
+      "type": "audio-mono"
+    },
+    {
+      "instrument": "guitar",
+      "role": "riff",
+      "side": "right",
+      "type": "audio-mono"
+    },
+    {
+      "instrument": "guitar",
+      "role": "lead",
+      "type": "audio-mono"
+    },
+    {
+      "instrument": "vocal",
+      "role": "lead",
+      "type": "audio-mono"
+    }
+  ]
+}

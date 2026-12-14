@@ -1,0 +1,34 @@
+{
+  "name": "music-production-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Independent MCP servers for music production (mcps/), with shared core/. One product, one version.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "core",
+    "mcps/*"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json && tsc -p mcps/studio-pro/bridge --noEmit",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "test": "npm run lint && npm run typecheck && vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "os": [
+    "darwin"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  // The one standard for every layer: Node code, tests and (by extension) the
+  // scripts that run inside a DAW. Never loosen it in a module.
+  "compilerOptions": {
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "useUnknownInCatchVariables": true,
+    "skipLibCheck": true,
+    "target": "ES2023",
+    "lib": ["ES2023"],
+    "types": ["node"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    // No build: Node runs the .ts files directly (type stripping), so imports
+    // name .ts files and only erasable syntax is allowed.
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "noEmit": true
+  },
+  "include": ["core/**/*.ts", "mcps/**/*.ts", "vitest.config.ts"],
+  // DAW-side scripts have their own runtime and config (they extend this one).
+  "exclude": ["mcps/*/bridge/**", "node_modules", ".runtime"]
+}

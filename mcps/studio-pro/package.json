@@ -1,0 +1,20 @@
+{
+  "name": "@mpm/studio-pro-mcp",
+  "private": true,
+  "type": "module",
+  "description": "Fender Studio Pro 8: tracks by convention (folders, buses, pan), tempo, key signature, markers and live MIDI.",
+  "os": [
+    "darwin"
+  ],
+  "exports": {
+    ".": "./index.ts",
+    "./*": "./*"
+  },
+  "dependencies": {
+    "@julusian/midi": "^3.9.0",
+    "@mpm/core": "*",
+    "fflate": "^0.8.4",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  }
+}

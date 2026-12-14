@@ -1,0 +1,14 @@
+{
+  "name": "@mpm/core",
+  "private": true,
+  "type": "module",
+  "description": "Shared by the server and the providers: the provider contracts, errors and utils.",
+  "exports": {
+    "./*": "./*"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "midi-file": "^1.2.4",
+    "zod": "^4.6.7"
+  }
+}

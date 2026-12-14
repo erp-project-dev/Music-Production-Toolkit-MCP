@@ -1,0 +1,15 @@
+{
+  "name": "@mpm/drummer-mcp",
+  "private": true,
+  "type": "module",
+  "description": "Drummer: drum parts composed with pieces, mapped to the drum plugin the user chooses.",
+  "exports": {
+    ".": "./index.ts",
+    "./*": "./*"
+  },
+  "dependencies": {
+    "@mpm/core": "*",
+    "midi-file": "^1.2.4",
+    "zod": "^4.6.7"
+  }
+}

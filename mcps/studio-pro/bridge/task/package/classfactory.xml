@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ClassFactory>
+	<Version name="music-production-mcp" version="0.1" vendor="music-production-mcp"/>
+	<!-- Shows up as the command "Track/MPM Track Edit". -->
+	<ScriptClass
+		classID="{8E1F5B6A-3C42-4D9E-A7B1-2F6C0D9E4A52}"
+		category="EditTask"
+		subCategory="TrackEdit"
+		name="MPM Track Edit"
+		sourceFile="MpmTrackTask.js"
+		functionName="createMpmTrackTask">
+	</ScriptClass>
+</ClassFactory>

@@ -1,0 +1,14 @@
+{
+  "name": "@mpm/suno-mcp",
+  "private": true,
+  "type": "module",
+  "description": "Suno: the song's lyrics, structure and style as a valid Suno prompt (title, style, exclude, lyrics), ready to copy.",
+  "exports": {
+    ".": "./index.ts",
+    "./*": "./*"
+  },
+  "dependencies": {
+    "@mpm/core": "*",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@mpm/vocalist-mcp",
+  "private": true,
+  "type": "module",
+  "description": "Vocalist: vocal melody ideas for a singer (lead, harmony, backing) as MIDI files or notes for a live track.",
+  "exports": {
+    ".": "./index.ts",
+    "./*": "./*"
+  },
+  "dependencies": {
+    "@mpm/core": "*",
+    "zod": "^4.6.7"
+  }
+}

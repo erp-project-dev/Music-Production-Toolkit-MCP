@@ -1,0 +1,14 @@
+{
+  "name": "@mpm/lyricist-mcp",
+  "private": true,
+  "type": "module",
+  "description": "Lyricist: lyrics that fit the song's structure, Spanish syllables and rhyme checked, as a block ready to copy.",
+  "exports": {
+    ".": "./index.ts",
+    "./*": "./*"
+  },
+  "dependencies": {
+    "@mpm/core": "*",
+    "zod": "^4.6.7"
+  }
+}

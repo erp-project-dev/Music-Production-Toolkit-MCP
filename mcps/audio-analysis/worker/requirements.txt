@@ -1,0 +1,13 @@
+# Audio analysis, in the project's Python venv (.runtime/venv). Installed by:
+#   .runtime/node/bin/node mcps/audio-analysis/server.ts install
+numpy
+scipy
+soundfile
+librosa
+torch
+torchaudio
+safetensors
+omegaconf
+transformers
+huggingface-hub
+pretty_midi

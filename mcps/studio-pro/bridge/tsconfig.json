@@ -1,0 +1,24 @@
+{
+  // Scripts that run inside Studio Pro. Same strictness as the rest (extends
+  // the root config); only the runtime differs: Studio Pro loads plain scripts
+  // with include_file(), so no modules: every file is a plain script sharing one
+  // global scope. The installer compiles them to ES2017 (outDir given at that moment) and
+  // bundles them (see setup/bridge-bundle.ts).
+  "extends": "../../../tsconfig.json",
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["ES2017"],
+    "types": [],
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "verbatimModuleSyntax": false,
+    "moduleDetection": "legacy",
+    "noEmit": false,
+    "allowImportingTsExtensions": false,
+    "erasableSyntaxOnly": false,
+    "noEmitOnError": true,
+    "rootDir": "."
+  },
+  "include": ["types/*.d.ts", "device/**/*.ts", "task/**/*.ts"],
+  "exclude": []
+}

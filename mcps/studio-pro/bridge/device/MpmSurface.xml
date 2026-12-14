@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- mpmTick is the doorbell: after writing request.json the server presses
+     note 119 on the port this device receives from. A trigger control toggling
+     a component param, so every press reaches paramChanged().
+     The mixer bank gives the component every console channel (name, colour, icon). -->
+<ControlSurface>
+	<Controls>
+		<Control name="mpmTick" type="trigger" options="receive">
+			<MidiMessage status="#90" address="#77"/>
+		</Control>
+	</Controls>
+	<Mappings>
+		<Global>
+			<Toggle control="mpmTick" param="mpmTick"/>
+		</Global>
+		<DeviceMapping device="MixerConsole" name="mixer">
+			<ScrollBank target="AllBank" pagesize="256" name="channels">
+				<foreach variable="$ch" count="256"><Strip/></foreach>
+			</ScrollBank>
+		</DeviceMapping>
+	</Mappings>
+</ControlSurface>

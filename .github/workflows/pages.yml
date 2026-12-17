@@ -1,9 +1,8 @@
 name: pages
 # Builds the web page from the MCPs (node site/build.ts) and publishes it on
-# GitHub Pages on every push to main.
+# GitHub Pages. Only when asked: gh workflow run pages.yml (or "Run workflow"
+# in the Actions tab). It publishes what is on main.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:

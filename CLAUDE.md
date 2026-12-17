@@ -77,3 +77,5 @@ once and registers only the MCPs they want.
   changes to `core/` and `site/` are written there, with no CHANGELOG of their own.
 - Never push automatically: `.claude/skills/push/SKILL.md` (push, and release
   when asked).
+- The web page (`site/`) is published only when the user asks: push first,
+  then `gh workflow run pages.yml` (it builds what is on main).

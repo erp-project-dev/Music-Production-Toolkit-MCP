@@ -1,0 +1,21 @@
+      <article class="mcp" id="{{folder}}" role="tabpanel" aria-labelledby="tab-{{folder}}">
+        <div class="side">
+          <header>
+            <span class="kind kind-{{kind}}">{{kindLabel}}</span>
+            <h3>{{name}}</h3>
+            <span class="ver">v{{version}}</span>
+            <a class="more" href="{{repo}}/tree/main/mcps/{{folder}}">README →</a>
+          </header>
+          <p class="tagline">{{tagline}}</p>
+          <h4>Ask it</h4>
+          <ul class="examples">
+{{{examples}}}
+          </ul>
+        </div>
+        <div>
+          <h4>{{toolCount}} tools</h4>
+          <ul class="tools">
+{{{tools}}}
+          </ul>
+        </div>
+      </article>

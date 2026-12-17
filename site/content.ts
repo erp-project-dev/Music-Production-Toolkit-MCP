@@ -1,5 +1,5 @@
-// The hand-written part of the site: what does not come from the code.
-// Every MCP in mcps/ needs an entry here; build.ts fails when one is missing.
+// The hand-written text of each MCP on the page (the rest of the page is in
+// src/). Every MCP in mcps/ needs an entry here; build.ts fails when one is missing.
 
 export interface McpPage {
   /** Short line under the name, for people (the code's summary is for the AI). */
@@ -63,11 +63,3 @@ export const MCP_PAGES: Record<string, McpPage> = {
     ],
   },
 };
-
-/** The flow the site shows: how the MCPs work together, the AI between them. */
-export const FLOW = [
-  { who: 'You', what: 'Ask in plain words: “a bass line for the chorus, locked to the kick”.' },
-  { who: 'Musician MCP', what: 'Composes the part with its own criteria and checks it can be played.' },
-  { who: 'MIDI file', what: 'Writes a new .mid file. Your existing files are never overwritten.' },
-  { who: 'DAW MCP', what: 'If you agree, writes the notes on the live track, and confirms what the DAW did.' },
-];

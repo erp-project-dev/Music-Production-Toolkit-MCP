@@ -56,6 +56,10 @@
   },
   "overrides": [
     {
+      "includes": ["site/src/**/*.css"],
+      "linter": { "rules": { "style": { "noDescendingSpecificity": "off" } } }
+    },
+    {
       "includes": ["mcps/*/bridge/**"],
       "linter": {
         "rules": {

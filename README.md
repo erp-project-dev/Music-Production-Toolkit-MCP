@@ -51,6 +51,13 @@ cd music-production-mcp && ./install.sh
 claude mcp add drummer -s user -- "$PWD/.runtime/node/bin/node" "$PWD/mcps/drummer/server.ts"
 ```
 
+Or with Codex (it keeps its own list in `~/.codex/config.toml`: an MCP
+registered in Claude is not in Codex until you add it there too):
+
+```sh
+codex mcp add drummer -- "$PWD/.runtime/node/bin/node" "$PWD/mcps/drummer/server.ts"
+```
+
 **Update:** `git pull`, then `./install.sh` again. It leaves `.runtime/`
 exactly as the new version asks: other Node and Python versions, and packages
 no longer listed, are removed; MCPs already set up are set up again.

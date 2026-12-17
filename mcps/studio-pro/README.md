@@ -27,10 +27,9 @@ Then add the device inside Studio Pro: [docs/setup.md](docs/setup.md).
 | [markers.md](docs/markers.md) | Reading markers, the bar-2 start |
 | [setup.md](docs/setup.md) | Connecting the bridge inside Studio Pro |
 | [development.md](docs/development.md) | How the bridge works |
+| [CHANGELOG.md](CHANGELOG.md) | Changes |
 
 ## Credits
 
 The bridge was written from scratch; the idea of a file mailbox woken by a MIDI
-note comes from [fender-studio-mcp](https://github.com/b4blue/fender-studio-mcp)
-and [studio-one-mcp](https://github.com/NeanderthalMan/studio-one-mcp), with thanks.
-| [CHANGELOG.md](CHANGELOG.md) | Changes |
+note comes from [studio-one-mcp](https://github.com/NeanderthalMan/studio-one-mcp), with thanks.

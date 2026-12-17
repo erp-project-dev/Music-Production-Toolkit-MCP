@@ -1,6 +1,6 @@
 # Changelog: Audio analysis
 
-Sections are versions of the repository ([CHANGELOG](../../CHANGELOG.md)).
+Sections are versions of this MCP (its package.json), not of the project. The project's releases: [CHANGELOG](../../CHANGELOG.md).
 
 ## 0.1.0
 

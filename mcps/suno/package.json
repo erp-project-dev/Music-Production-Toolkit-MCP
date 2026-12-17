@@ -1,5 +1,6 @@
 {
   "name": "@mpm/suno-mcp",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "description": "Suno: the song's lyrics, structure and style as a valid Suno prompt (title, style, exclude, lyrics), ready to copy.",

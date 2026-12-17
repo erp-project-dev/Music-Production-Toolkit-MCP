@@ -30,11 +30,11 @@ Check that the folder, id and prefix are not taken (`ls mcps`). Show the plan
 
 ```
 mcps/<name>/
-  package.json        @mpm/<name>-mcp, no version; copy the fields of another MCP
+  package.json        @mpm/<name>-mcp, "version": "0.1.0"; copy the fields of another MCP
   index.ts            the Provider: identity, summary, tools
   server.ts           runMcp(<camelId>()) — copy from another MCP
   README.md           what it does, Setup (only if needed), table of its docs
-  CHANGELOG.md        "## <next repo version>" + what it does
+  CHANGELOG.md        "## 0.1.0" + what it does (its own version)
   docs/commands.md    | You ask | Tool | What happens | + inputs
   tools/<verb>-<thing>.tool.ts
   __tests__/<name>.test.ts
@@ -52,7 +52,7 @@ import { ownPackage } from '@mpm/core/mcp/package.util.js';
 
 import { mapTool } from './tools/map.tool.js';
 
-/** The repository's version and this MCP's files; its identity is here. */
+/** Its own version lives in its package.json (history: CHANGELOG.md); its identity, here. */
 const pkg = ownPackage(import.meta.url);
 
 export function <camelId>(): Provider {
@@ -90,7 +90,7 @@ export const mapTool = () =>
 Then register it:
 
 - Root `README.md`: one row in the MCP table.
-- Root `CHANGELOG.md`: a line linking `mcps/<name>/CHANGELOG.md` under the next version.
+- Root `CHANGELOG.md`: a line "[<name> 0.1.0]" linking `mcps/<name>/CHANGELOG.md` under the next project release.
 - `npm install` to link the workspace.
 
 ## 3. Rules
@@ -115,4 +115,4 @@ Then register it:
 npm test
 ```
 
-Report what was created. The version is set at release time (push skill).
+Report what was created. It starts at its own 0.1.0; the push skill bumps it when it changes.

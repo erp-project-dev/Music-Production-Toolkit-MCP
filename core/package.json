@@ -1,5 +1,6 @@
 {
   "name": "@mpm/core",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "description": "Shared by the server and the providers: the provider contracts, errors and utils.",

@@ -69,8 +69,11 @@ once and registers only the MCPs they want.
 - Tests live in each package's `__tests__/`; there is no root test folder.
 - `npm test` (lint + types + tests) must pass. Real-DAW checks are
   manual, on a scratch song.
-- One version for the repo (root package.json). Root CHANGELOG.md: per version,
-  a line per changed MCP linking to `mcps/<name>/CHANGELOG.md` (the details),
-  plus core changes.
+- Versions like an npm monorepo: the project has its version (root
+  package.json, no git tags); each MCP has its own (its package.json, reported
+  to the client) and its own CHANGELOG under its own version numbers. Only
+  what changed gets a new version. Root CHANGELOG.md, per project release, a
+  line per changed MCP with the version it reached, linking its CHANGELOG;
+  changes to `core/` and `site/` are written there, with no CHANGELOG of their own.
 - Never push automatically: `.claude/skills/push/SKILL.md` (push, and release
   when asked).

@@ -1,5 +1,6 @@
 {
   "name": "@mpm/audio-analysis-mcp",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "description": "Audio analysis: turn a recorded instrument (drums, bass, synth) into generic notes other providers can write.",

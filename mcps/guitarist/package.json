@@ -1,5 +1,6 @@
 {
   "name": "@mpm/guitarist-mcp",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "description": "Guitarist: rhythm and lead guitar parts in the chosen tuning, playable on the fretboard, as MIDI files or notes for a live track.",

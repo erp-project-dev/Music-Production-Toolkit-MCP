@@ -4,7 +4,7 @@ import { ownPackage } from '@mpm/core/mcp/package.util.ts';
 import { mapTool } from './tools/map.tool.ts';
 import { promptTool } from './tools/prompt.tool.ts';
 
-/** Its version lives in package.json (history: CHANGELOG.md); its identity, here. */
+/** Its own version lives in its package.json (history: CHANGELOG.md); its identity, here. */
 const pkg = ownPackage(import.meta.url);
 
 export function suno(): Provider {

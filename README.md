@@ -88,8 +88,11 @@ installed something outside the repository, like the Studio Pro bridge).
 | `mcps/` | The MCPs, each with its own README, docs and CHANGELOG. A musician MCP also holds how to compose and play its instrument. |
 | `core/` | Shared code: the MCP contract, MIDI files, errors. |
 
-One version for the whole repository (root `package.json`).
-[CHANGELOG.md](CHANGELOG.md) lists each version and links to each MCP's details. `npm test` checks the whole repository.
+Versions work like an npm monorepo: the project has its version (root
+`package.json`), and each MCP has its own, with its own CHANGELOG.
+[CHANGELOG.md](CHANGELOG.md) lists each project release with the MCPs that
+changed in it and the version each one reached, plus the changes to `core/`
+and the web page. `npm test` checks the whole repository.
 
 ## Credits
 

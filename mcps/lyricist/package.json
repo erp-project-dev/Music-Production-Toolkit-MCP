@@ -1,5 +1,6 @@
 {
   "name": "@mpm/lyricist-mcp",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "description": "Lyricist: lyrics that fit the song's structure, Spanish syllables and rhyme checked, as a block ready to copy.",

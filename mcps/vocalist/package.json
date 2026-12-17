@@ -1,5 +1,6 @@
 {
   "name": "@mpm/vocalist-mcp",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "description": "Vocalist: vocal melody ideas for a singer (lead, harmony, backing) as MIDI files or notes for a live track.",

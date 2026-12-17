@@ -1,5 +1,6 @@
 {
   "name": "@mpm/studio-pro-mcp",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "description": "Fender Studio Pro 8: tracks by convention (folders, buses, pan), tempo, key signature, markers and live MIDI.",

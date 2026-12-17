@@ -1,6 +1,6 @@
 // The contract every MCP in mcps/ must meet, found on disk (no list to keep):
-// what an MCP must have and must not do, plus the
-// repository version. A new MCP (by hand, by the new-mcp skill or by another
+// what an MCP must have and must not do, its own version and CHANGELOG, plus
+// the project's version (like packages in an npm monorepo). A new MCP (by hand, by the new-mcp skill or by another
 // agent) fails here until it complies.
 
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
@@ -58,15 +58,14 @@ describe.each(providers.map((p) => [p.id, p] as const))('provider %s', (_id, p) 
     expect(p.contract).toBe(PROVIDER_CONTRACT);
   });
 
-  it("reports the repository's version; its CHANGELOG sections are repository versions linked from the root", () => {
-    const repo = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8')) as { version: string };
-    expect(p.version).toBe(repo.version);
+  it('has its own version, with its entry in its own CHANGELOG, linked from the root CHANGELOG', () => {
+    const pkg = JSON.parse(readFileSync(join(folder, 'package.json'), 'utf8')) as { version?: string };
+    expect(pkg.version, `${rel}/package.json version`).toMatch(SEMVER);
+    expect(p.version).toBe(pkg.version);
     const changelog = join(folder, 'CHANGELOG.md');
     expect(existsSync(changelog), `${rel}/CHANGELOG.md`).toBe(true);
-    const rootLog = readFileSync(join(root, 'CHANGELOG.md'), 'utf8');
-    for (const [, v] of readFileSync(changelog, 'utf8').matchAll(/^## (\S+)/gm))
-      expect(rootLog, `${rel} ${v}`).toMatch(new RegExp(`^## ${(v ?? '').replace(/\./g, '\\.')}\\b`, 'm'));
-    expect(rootLog).toContain(`mcps/${rel}/CHANGELOG.md`);
+    expect(readFileSync(changelog, 'utf8')).toMatch(new RegExp(`^## ${(pkg.version ?? '').replace(/\./g, '\\.')}\\b`, 'm'));
+    expect(readFileSync(join(root, 'CHANGELOG.md'), 'utf8')).toContain(`[${rel} ${pkg.version}](mcps/${rel}/CHANGELOG.md)`);
   });
 
   it('documents itself: README.md and docs/commands.md', () => {
@@ -103,10 +102,9 @@ describe.each(providers.map((p) => [p.id, p] as const))('provider %s', (_id, p) 
     expect(offenders).toEqual([]);
   });
 
-  it('is the workspace package @mpm/<folder>-mcp, without a version', () => {
-    const pkg = JSON.parse(readFileSync(join(folder, 'package.json'), 'utf8')) as { name: string; version?: string };
+  it('is the workspace package @mpm/<folder>-mcp', () => {
+    const pkg = JSON.parse(readFileSync(join(folder, 'package.json'), 'utf8')) as { name: string };
     expect(pkg.name).toBe(`@mpm/${rel}-mcp`);
-    expect(pkg.version).toBeUndefined();
   });
 
   it('depends on no other provider, in package.json or in imports (only @mpm/core)', () => {
@@ -133,7 +131,7 @@ describe.each(providers.map((p) => [p.id, p] as const))('provider %s', (_id, p) 
 });
 
 describe('providers', () => {
-  it('the repository has one semver version with its entry in the root CHANGELOG.md', () => {
+  it('the project has its own semver version with its entry in the root CHANGELOG.md', () => {
     const { version } = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8')) as { version: string };
     expect(version).toMatch(SEMVER);
     expect(readFileSync(join(root, 'CHANGELOG.md'), 'utf8')).toMatch(new RegExp(`^## ${version.replace(/\./g, '\\.')}\\b`, 'm'));

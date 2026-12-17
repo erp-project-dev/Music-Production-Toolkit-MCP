@@ -1,5 +1,6 @@
 {
   "name": "@mpm/drummer-mcp",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "description": "Drummer: drum parts composed with pieces, mapped to the drum plugin the user chooses.",

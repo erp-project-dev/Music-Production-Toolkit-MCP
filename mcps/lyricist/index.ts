@@ -5,7 +5,7 @@ import { fitTool } from './tools/fit.tool.ts';
 import { formatTool } from './tools/format.tool.ts';
 import { mapTool } from './tools/map.tool.ts';
 
-/** Its version lives in package.json (history: CHANGELOG.md); its identity, here. */
+/** Its own version lives in its package.json (history: CHANGELOG.md); its identity, here. */
 const pkg = ownPackage(import.meta.url);
 
 export function lyricist(): Provider {

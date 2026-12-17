@@ -1,5 +1,6 @@
 {
   "name": "@mpm/bassist-mcp",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "description": "Bassist: bass lines for any bass plugin (EZbass or a given range), as MIDI files or notes for a live track.",

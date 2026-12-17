@@ -6,7 +6,7 @@ import { readMidiTool } from './tools/read-midi.tool.ts';
 import { validateMidiTool } from './tools/validate-midi.tool.ts';
 import { writeMidiTool } from './tools/write-midi.tool.ts';
 
-/** Its version lives in package.json (history: CHANGELOG.md); its identity, here. */
+/** Its own version lives in its package.json (history: CHANGELOG.md); its identity, here. */
 const pkg = ownPackage(import.meta.url);
 
 export function guitarist(): Provider {

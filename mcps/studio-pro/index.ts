@@ -8,7 +8,7 @@ import { mailboxDir } from './setup/paths.ts';
 import { fenderSetup } from './setup/setup.ts';
 import { fenderTools } from './tools/index.ts';
 
-/** Its version lives in package.json (history: CHANGELOG.md); its identity, here. */
+/** Its own version lives in its package.json (history: CHANGELOG.md); its identity, here. */
 const pkg = ownPackage(import.meta.url);
 
 export function fenderStudio(): Provider {

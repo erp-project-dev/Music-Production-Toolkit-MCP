@@ -1,5 +1,6 @@
 {
   "name": "@mpm/keyboardist-mcp",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "description": "Keyboardist: keys parts for any 88-key plugin, humanized by default, as MIDI files or notes for a live track.",

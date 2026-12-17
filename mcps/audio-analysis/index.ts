@@ -5,7 +5,7 @@ import { ownPackage } from '@mpm/core/mcp/package.util.ts';
 import { audioSetup } from './setup/setup.ts';
 import { analyzeTool } from './tools/analyze.tool.ts';
 
-/** Its version lives in package.json (history: CHANGELOG.md); its identity, here. */
+/** Its own version lives in its package.json (history: CHANGELOG.md); its identity, here. */
 const pkg = ownPackage(import.meta.url);
 
 export function audioAnalysis(): Provider {

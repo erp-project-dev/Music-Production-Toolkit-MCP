@@ -17,13 +17,14 @@ concurrency:
 
 jobs:
   build:
-    # macOS: package.json only installs on darwin.
-    runs-on: macos-latest
+    # Linux: macOS runners can queue for a long time. package.json is
+    # darwin-only for users; the page build needs nothing macOS, so --force.
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
-      - run: npm ci
+      - run: npm ci --force
       - run: node site/build.ts
       - uses: actions/upload-pages-artifact@v3
         with: { path: site/dist }

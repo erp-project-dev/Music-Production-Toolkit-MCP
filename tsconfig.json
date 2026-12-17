@@ -22,7 +22,7 @@
     "verbatimModuleSyntax": true,
     "noEmit": true
   },
-  "include": ["core/**/*.ts", "mcps/**/*.ts", "vitest.config.ts"],
+  "include": ["core/**/*.ts", "mcps/**/*.ts", "site/**/*.ts", "vitest.config.ts"],
   // DAW-side scripts have their own runtime and config (they extend this one).
   "exclude": ["mcps/*/bridge/**", "node_modules", ".runtime"]
 }
